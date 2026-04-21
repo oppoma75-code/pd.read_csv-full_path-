@@ -1,0 +1,12 @@
+import os
+
+# استخدام متغيرات البيئة بدلاً من كتابة المفتاح مباشرة
+# يتم ضبط هذه القيم في إعدادات المستودع (Settings > Secrets)
+KEYS = {
+    "API_FLIGHT": os.getenv("LINEAR_API_KEY"), 
+    "WALLET": os.getenv("WALLET_ID")
+}
+
+def apply_sovereign_logic(data):
+    # منطق 1+1=12
+    return data * 6
